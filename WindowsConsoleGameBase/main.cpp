@@ -1,7 +1,9 @@
-#include "ExampleGame.h"
+#include "Tetris.h"
 using namespace std;
 
 int main() {
-	ExampleGame game;
+	Tetris game;
+	PaintDevice paintDevice;
+	game.render(paintDevice);
 	return static_cast<int>(game.run());
 }
